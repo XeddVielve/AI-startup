@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    // Target and Module - FIXED FOR FRONTEND
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],
+    
+    // Module Resolution - KEY FIXES HERE
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    
+    // File Layout - SIMPLIFIED
+    "rootDir": "./src",
+    "baseUrl": ".",
+    
+    // Build Settings - FOR VITE
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    
+    // React Settings
+    "jsx": "react-jsx",
+    "useDefineForClassFields": true,
+    
+    // Type Checking - BALANCED STRICTNESS
+    "strict": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    
+    // Other Settings
+    "forceConsistentCasingInFileNames": true,
+    "moduleDetection": "force",
+    "types": ["vite/client"]
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
